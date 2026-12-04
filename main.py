@@ -4,10 +4,10 @@ from pathlib import Path
 
 
 FORECAST = (
-    "$55,200 by 21:00 WIB Dec 5. BTC bounced $50,730 to $54,382 after the NSA "
-    "quantum panic, a story shock not a code break, and IBIT inflows resumed "
-    "($221.5M Dec 2). Holding $52,884, reclaiming the $55,500 Nov 21 floor "
-    "puts $55,200 in reach. Risk: losing it retests $50,730."
+    "$52,500 BTC/USD at 21:00 WIB (14:00 UTC) Dec 5, 2026. CoinGecko spot "
+    "$52,041 is below $52,884, weakening the rebound case. Expect a modest "
+    "recovery; $54,382 and $55,500 are overhead. Risk: a break of $50,730 "
+    "extends the selloff."
 )
 
 
